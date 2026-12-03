@@ -1,0 +1,6 @@
+build/
+nob
+*.old
+*.obj
+*.o
+*.exe
